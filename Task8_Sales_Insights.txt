@@ -1,0 +1,64 @@
+🧾 Task 8 – Insights Summary
+
+Dataset: Sample – Superstore.csv
+Tool Used: Power BI
+Dashboard Title: Superstore Sales Performance Dashboard
+
+🔹 Overall Performance
+
+1. The company generated steady sales growth throughout the year.
+
+2. Total Sales ≈ $2.3 M and Total Profit ≈ $286 K, with profit margins improving in later months.
+
+3. November and December recorded the highest revenue, suggesting a strong holiday-season effect.
+
+
+🔹 Regional Insights
+
+1. The West Region contributed the highest sales and strongest profitability, followed by the East.
+
+2. The South Region had moderate sales but thinner profit margins.
+
+3. Regional filtering revealed that discount levels heavily influenced profitability differences.
+
+
+🔹 Category Performance
+
+1. Technology dominates both sales and profit share, contributing about 36 % of total sales.
+
+2. Office Supplies delivers stable mid-range revenue.
+
+3. Furniture lags behind in profit due to higher discounting and shipping costs.
+
+
+🔹 Product & Segment Trends
+
+1. Top Products: Printers, Copiers, and Phones generated the most revenue.
+
+2. Corporate Segment produces the highest overall sales, while Consumer Segment shows greater volume but smaller margins.
+
+3. Home Office Segment remains lowest in both sales and profit share.
+
+
+🔹 Profit and Discount Relationship
+
+1. The scatter plot revealed that products with higher discounts → lower profit, confirming that aggressive discounting erodes margins.
+
+2. Maintaining optimal discount ranges can significantly improve profit retention.
+
+
+🔹 Key Takeaways for Business Stakeholders
+
+1. Focus marketing campaigns in the West Region to leverage strong sales trends.
+
+2. Consider optimizing discounts on Furniture and Office Supplies to improve profit.
+
+3. Expand product availability in Technology Category, which shows consistent growth.
+
+4. Maintain inventory planning around Q4 months (Nov–Dec) to meet peak demand.
+
+
+📊 Conclusion
+
+The Superstore Sales Dashboard clearly highlights that regional focus, discount management, and product category optimization can lead to measurable improvements in overall profitability.
+This interactive dashboard allows management to explore results dynamically by month, region, and category, ensuring data-driven decision-making.
